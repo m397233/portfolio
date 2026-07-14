@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noor Muhammad | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+
+        <button onclick="darkMode()" class="btn">🌙 Dark Mode</button>
+     </nav>
+
+     <!-- Hero Section -->
+     <section class="hero hidden">
+
+
+
+        <img src="profile.jpg" alt="Noor Muhammad">
+
+        <h1>Hi, I'm Noor Muhammad</h1>
+
+        <h2 id="typing"></h2>
+
+        <p>
+            I create beautiful, responsive and modern websites using HTML, CSS and JavaScript.
+        </p>
+
+        <a href="#contact" class="btn" onclick="hireMe()">Hire Me</a>
+        <a href="Noor_Muhammad_Sohail_CV.docx" download class="btn">
+    📄 Download CV
+</a>
+
+    </section>
+
+    <hr>
+
+    <!-- Skills -->
+    <section id="skills" class="hidden">
+
+    <h3>My Skills</h3>
+
+    <div class="skill">
+
+        <p>HTML - 95%</p>
+        <div class="progress">
+            <div class="progress-bar html"></div>
+        </div>
+
+        <p>CSS - 90%</p>
+        <div class="progress">
+            <div class="progress-bar css"></div>
+        </div>
+
+        <p>JavaScript - 80%</p>
+        <div class="progress">
+            <div class="progress-bar js"></div>
+        </div>
+
+     </div>
+
+</section>
+
+    <hr>
+
+    <!-- Projects -->
+    <section id="projects" class="hidden">
+
+        <h3>My Projects</h3>
+
+        <div class="projects">
+
+            <div class="project-box">
+                <h4>Portfolio Website</h4>
+                <p>My personal portfolio website built using HTML and CSS.</p>
+            </div>
+
+            <div class="project-box">
+                <h4>Landing Page</h4>
+                <p>A modern responsive landing page design.</p>
+            </div>
+
+            <div class="project-box">
+                <h4>Calculator</h4>
+                <p>Simple calculator made with HTML, CSS and JavaScript.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- Services -->
+    <section id="services" class="hidden">
+
+        <h3>My Services</h3>
+
+        <div class="services">
+
+            <div class="service-box">
+                <h4>Web Design</h4>
+                <p>Beautiful and modern website designs.</p>
+            </div>
+
+            <div class="service-box">
+                <h4>Web Development</h4>
+                <p>Responsive websites using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="service-box">
+                <h4>Portfolio Website</h4>
+                <p>I create personal portfolio websites.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <section id="testimonials">
+
+    <h3>What Clients Say</h3>
+
+    <div class="testimonials">
+
+        <div class="testimonial-box">
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <p>"Amazing website! Highly recommended."</p>
+            <strong>- Ali Khan</strong>
+        </div>
+
+        <div class="testimonial-box">
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <p>"Very professional work."</p>
+            <strong>- Ahmed</strong>
+        </div>
+
+        <div class="testimonial-box">
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <p>"Fast delivery and great design."</p>
+            <strong>- Usman</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<hr>
+    <!-- About Me -->
+
+<section id="about" class="hidden">
+
+    <h3>About Me</h3>
+
+    <p>
+        My name is <strong>Noor Muhammad</strong>. I am learning Front-End Web Development.
+        I build responsive and modern websites using HTML, CSS and JavaScript.
+        My goal is to become a professional Web Developer and work on real projects.
+    </p>
+
+</section>
+
+<hr>
+
+    <hr>
+
+    <!-- Contact -->
+   <section id="contact" class="hidden">
+
+    <h3>Contact Me</h3>
+
+    <form class="contact-form" id="contactForm">
+
+       <input type="text" id="name" placeholder="Enter Your Name" required>
+
+     <input type="email" id="email" placeholder="Enter Your Email" required>
+
+     <textarea id="message" placeholder="Write Your Message" rows="6" required></textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+    <footer>
+
+        <p>© 2026 Noor Muhammad. All Rights Reserved.</p>
+
+        <a href="https://github.com/" target="_blank">GitHub</a> |
+        <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a> |
+        <a href="mailto:noor@example.com">Email</a>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
